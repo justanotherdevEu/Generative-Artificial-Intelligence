@@ -1,4 +1,4 @@
-this repo, Research_Proposal_based_on_RAG , was my final project for Applied Generative Ai Postgraduate Diploma at Johns Hopkins University, on remote. Promoted on June 2026. 
+this repo, LLM-RAG-Research-Pipeline , was my final project for Applied Generative Ai Postgraduate Diploma at Johns Hopkins University, on remote. Promoted on June 2026. 
 
                                                             What does this do?
 
